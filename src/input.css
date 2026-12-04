@@ -30,15 +30,6 @@
   font-style: normal;
   font-display: swap; /*renders it with normal text before the custom one loads in so it doesnt not exist*/
 }
-@font-face {
-  font-family: 'NOTHINGFONT';
-  src: url('../fonts/nothing_font/nothing-font.otf.woff2') format('woff2'),
-       url('../fonts/nothing_font/nothing-font.ttf') format('truetype'); /*fallback for when the other newer one doesn't work*/
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap; /*renders it with normal text before the custom one loads in so it doesnt not exist*/
-@import "tailwindcss";
-}
 @theme {
   /*creates a 'font-[name]' utility class*/
   --font-ledlight: "LEDLIGHT", sans-serif;
