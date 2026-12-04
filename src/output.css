@@ -79,6 +79,7 @@
       --text-lg: 1.125rem;
       --text-lg--line-height: calc(1.75 / 1.125);
       --text-xl: 1.25rem;
+      --text-xl--line-height: calc(1.75 / 1.25);
       --text-2xl: 1.5rem;
       --text-2xl--line-height: calc(2 / 1.5);
       --text-5xl: 3rem;
@@ -92,6 +93,7 @@
       --font-igotup: "IGOTUP", sans-serif;
       --font-pennylanecorrodedbold: "PENNYLANECORRODEDBOLD", sans-serif;
       --font-zoyam: "ZOYAM", sans-serif;
+      --font-nothing-font: "NOTHING_FONT", sans-serif;
     }
   }
   @layer base {
@@ -366,6 +368,9 @@
     }
     .font-ledlight {
       font-family: var(--font-ledlight);
+    }
+    .font-nothing-font {
+      font-family: var(--font-nothing-font);
     }
     .font-pennylanecorrodedbold {
       font-family: var(--font-pennylanecorrodedbold);
