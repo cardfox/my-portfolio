@@ -31,7 +31,7 @@
   font-display: swap; /*renders it with normal text before the custom one loads in so it doesnt not exist*/
 }
 @font-face {
-  font-family: 'NOTHING_FONT';
+  font-family: 'NOTHINGFONT';
   src: url('../fonts/nothing_font/nothing-font.otf.woff2') format('woff2'),
        url('../fonts/nothing_font/nothing-font.ttf') format('truetype'); /*fallback for when the other newer one doesn't work*/
   font-weight: normal;
@@ -45,5 +45,8 @@
   --font-igotup: "IGOTUP", sans-serif;
   --font-pennylanecorrodedbold: "PENNYLANECORRODEDBOLD", sans-serif;
   --font-zoyam: "ZOYAM", sans-serif;
-  --font-nothing-font: "NOTHING_FONT", sans-serif;
+  --font-nothing-font: "NOTHINGFONT", sans-serif;
 }
+
+@import "tailwindcss";
+
