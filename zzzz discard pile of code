@@ -20,3 +20,5 @@ Failed Favicons
   font-display: swap; /*renders it with normal text before the custom one loads in so it doesnt not exist*/
 @import "tailwindcss";
 }
+
+<div class="columns-3 space-y-8 gap-8 mb-10">
