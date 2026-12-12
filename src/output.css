@@ -301,70 +301,6 @@
   .inline-block {
     display: inline-block;
   }
-  .table {
-    display: table;
-  }
-  .size-\[3000px\] {
-    width: 3000px;
-    height: 3000px;
-  }
-  .h-315 {
-    height: calc(var(--spacing) * 315);
-  }
-  .h-315\.25 {
-    height: calc(var(--spacing) * 315.25);
-  }
-  .h-\[2160\] {
-    height: 2160;
-  }
-  .h-\[2280px\] {
-    height: 2280px;
-  }
-  .h-\[2448px\] {
-    height: 2448px;
-  }
-  .h-\[2858px\] {
-    height: 2858px;
-  }
-  .h-\[2997px\] {
-    height: 2997px;
-  }
-  .h-\[3000px\] {
-    height: 3000px;
-  }
-  .h-\[3113px\] {
-    height: 3113px;
-  }
-  .h-\[3296px\] {
-    height: 3296px;
-  }
-  .h-\[3315px\] {
-    height: 3315px;
-  }
-  .h-\[3647px\] {
-    height: 3647px;
-  }
-  .h-\[3648px\] {
-    height: 3648px;
-  }
-  .h-\[3764px\] {
-    height: 3764px;
-  }
-  .h-\[4000\] {
-    height: 4000;
-  }
-  .h-\[4000px\] {
-    height: 4000px;
-  }
-  .h-\[4096px\] {
-    height: 4096px;
-  }
-  .h-\[4340px\] {
-    height: 4340px;
-  }
-  .h-\[4341px\] {
-    height: 4341px;
-  }
   .h-auto {
     height: auto;
   }
@@ -373,57 +309,6 @@
   }
   .w-64 {
     width: calc(var(--spacing) * 64);
-  }
-  .w-293 {
-    width: calc(var(--spacing) * 293);
-  }
-  .w-293\.75 {
-    width: calc(var(--spacing) * 293.75);
-  }
-  .w-\[2004px\] {
-    width: 2004px;
-  }
-  .w-\[2358px\] {
-    width: 2358px;
-  }
-  .w-\[2731px\] {
-    width: 2731px;
-  }
-  .w-\[2742px\] {
-    width: 2742px;
-  }
-  .w-\[3000\] {
-    width: 3000;
-  }
-  .w-\[3000px\] {
-    width: 3000px;
-  }
-  .w-\[3264px\] {
-    width: 3264px;
-  }
-  .w-\[3315px\] {
-    width: 3315px;
-  }
-  .w-\[3648px\] {
-    width: 3648px;
-  }
-  .w-\[3872\] {
-    width: 3872;
-  }
-  .w-\[4000px\] {
-    width: 4000px;
-  }
-  .w-\[4193px\] {
-    width: 4193px;
-  }
-  .w-\[4341px\] {
-    width: 4341px;
-  }
-  .w-\[5472px\] {
-    width: 5472px;
-  }
-  .w-\[5759px\] {
-    width: 5759px;
   }
   .w-full {
     width: 100%;
@@ -434,23 +319,14 @@
   .max-w-full {
     max-width: 100%;
   }
-  .border-collapse {
-    border-collapse: collapse;
-  }
   .cursor-zoom-in {
     cursor: zoom-in;
-  }
-  .resize {
-    resize: both;
   }
   .columns-3 {
     columns: 3;
   }
   .grid-cols-1 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
-  }
-  .grid-cols-3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .flex-col {
     flex-direction: column;
@@ -470,11 +346,6 @@
   .gap-10 {
     gap: calc(var(--spacing) * 10);
   }
-  :where(.space-y-0 > :not(:last-child)) {
-    --tw-space-y-reverse: 0;
-    margin-block-start: 0;
-    margin-block-end: 0;
-  }
   :where(.space-y-5 > :not(:last-child)) {
     --tw-space-y-reverse: 0;
     margin-block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));
@@ -487,10 +358,6 @@
   }
   .rounded-lg {
     border-radius: var(--radius-lg);
-  }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
   }
   .bg-\[\#6d3a70\] {
     background-color: #6d3a70;
@@ -573,10 +440,6 @@
   .text-sm {
     font-size: var(--text-sm);
     line-height: var(--tw-leading, var(--text-sm--line-height));
-  }
-  .text-xl {
-    font-size: var(--text-xl);
-    line-height: var(--tw-leading, var(--text-xl--line-height));
   }
   .text-xl\/20 {
     font-size: var(--text-xl);
@@ -672,15 +535,6 @@
     --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
-  }
-  .transition {
-    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
-    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
-    transition-duration: var(--tw-duration, var(--default-transition-duration));
-  }
   .transition-transform {
     transition-property: transform, translate, scale, rotate;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
@@ -699,12 +553,6 @@
       --tw-scale-x: 102%;
       --tw-scale-y: 102%;
       --tw-scale-z: 102%;
-      scale: var(--tw-scale-x) var(--tw-scale-y);
-    }
-    .hover\:scale-110:hover {
-      --tw-scale-x: 110%;
-      --tw-scale-y: 110%;
-      --tw-scale-z: 110%;
       scale: var(--tw-scale-x) var(--tw-scale-y);
     }
     .hover\:text-\[\#d55cdb\]:hover {
@@ -734,21 +582,10 @@
     .hover\:underline:hover {
       text-decoration-line: underline;
     }
-    .hover\:opacity-90:hover {
-      opacity: 90%;
-    }
-  }
-  @media (width >= 40rem) {
-    .sm\:grid-cols-1 {
-      grid-template-columns: repeat(1, minmax(0, 1fr));
-    }
   }
   @media (width >= 48rem) {
     .md\:grid-cols-3 {
       grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-    .md\:grid-cols-4 {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 }
@@ -756,11 +593,6 @@
   syntax: "*";
   inherits: false;
   initial-value: 0;
-}
-@property --tw-border-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
 }
 @property --tw-leading {
   syntax: "*";
@@ -835,11 +667,6 @@
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @property --tw-duration {
   syntax: "*";
   inherits: false;
@@ -867,7 +694,6 @@
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
       --tw-space-y-reverse: 0;
-      --tw-border-style: solid;
       --tw-leading: initial;
       --tw-font-weight: initial;
       --tw-shadow: 0 0 #0000;
@@ -884,7 +710,6 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-outline-style: solid;
       --tw-duration: initial;
       --tw-ease: initial;
       --tw-scale-x: 1;
