@@ -71,13 +71,18 @@
   --color-rose-400: oklch(71.2% 0.194 13.428);
   --color-rose-500: oklch(64.5% 0.246 16.439);
   --color-slate-500: oklch(55.4% 0.046 257.417);
+  --color-gray-700: oklch(37.3% 0.034 259.733);
+  --color-gray-900: oklch(21% 0.034 264.665);
   --color-neutral-500: oklch(55.6% 0 none);
   --color-stone-500: oklch(55.3% 0.013 58.071);
+  --color-mauve-400: oklch(71.1% 0.019 323.02);
   --color-mauve-500: oklch(54.2% 0.034 322.5);
   --color-mauve-700: oklch(36.4% 0.029 323.89);
   --color-black: #000;
   --spacing: 0.25rem;
   --container-7xl: 80rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: calc(1 / 0.75);
   --text-sm: 0.875rem;
   --text-sm--line-height: calc(1.25 / 0.875);
   --text-base: 1rem;
@@ -256,8 +261,14 @@
   .top-0 {
     top: 0px;
   }
+  .bottom-0 {
+    bottom: 0px;
+  }
   .left-0 {
     left: 0px;
+  }
+  .z-10 {
+    z-index: 10;
   }
   .z-50 {
     z-index: 50;
@@ -276,6 +287,9 @@
   }
   .mt-10 {
     margin-top: calc(var(--spacing) * 10);
+  }
+  .mt-auto {
+    margin-top: auto;
   }
   .mb-3 {
     margin-bottom: calc(var(--spacing) * 3);
@@ -334,9 +348,6 @@
   .resize {
     resize: both;
   }
-  .\[scrollbar-gutter\:stable\] {
-    scrollbar-gutter: stable;
-  }
   .scrollbar-gutter-stable {
     scrollbar-gutter: stable;
   }
@@ -384,11 +395,45 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-3 {
+    border-style: var(--tw-border-style);
+    border-width: 3px;
+  }
+  .border-gray-900 {
+    border-color: var(--color-gray-900);
+  }
+  .bg-\[\#2e0b1d\] {
+    background-color: #2e0b1d;
+  }
+  .bg-\[\#2e0b2d\] {
+    background-color: #2e0b2d;
+  }
+  .bg-\[\#2e0b4d\] {
+    background-color: #2e0b4d;
+  }
+  .bg-\[\#4e0b1d\] {
+    background-color: #4e0b1d;
+  }
+  .bg-\[\#4e0b4d\] {
+    background-color: #4e0b4d;
+  }
+  .bg-\[\#5e3a4c\] {
+    background-color: #5e3a4c;
+  }
   .bg-\[\#6d3a70\] {
     background-color: #6d3a70;
   }
+  .bg-\[\#7d506f\] {
+    background-color: #7d506f;
+  }
+  .bg-\[\#7d507b\] {
+    background-color: #7d507b;
+  }
   .bg-\[\#d2a7d6\] {
     background-color: #d2a7d6;
+  }
+  .bg-gray-900 {
+    background-color: var(--color-gray-900);
   }
   .bg-red-900 {
     background-color: var(--color-red-900);
@@ -399,11 +444,8 @@
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
   }
-  .py-1 {
-    padding-block: var(--spacing);
-  }
-  .py-1\.5 {
-    padding-block: calc(var(--spacing) * 1.5);
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
   }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
@@ -446,6 +488,9 @@
   }
   .font-ledlight {
     font-family: var(--font-ledlight);
+  }
+  .font-mono {
+    font-family: var(--font-mono);
   }
   .font-nothing-font {
     font-family: var(--font-nothing-font);
@@ -492,6 +537,10 @@
     font-size: var(--text-xl);
     line-height: calc(var(--spacing) * 20);
   }
+  .text-xs {
+    font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+  }
   .leading-loose {
     --tw-leading: var(--leading-loose);
     line-height: var(--leading-loose);
@@ -502,6 +551,15 @@
   }
   .text-\[\#4f0eb5\] {
     color: #4f0eb5;
+  }
+  .text-\[\#a8728c\] {
+    color: #a8728c;
+  }
+  .text-\[\#bd7196\] {
+    color: #bd7196;
+  }
+  .text-\[\#e07ea5\] {
+    color: #e07ea5;
   }
   .text-amber-600 {
     color: var(--color-amber-600);
@@ -518,6 +576,9 @@
   .text-fuchsia-800 {
     color: var(--color-fuchsia-800);
   }
+  .text-gray-700 {
+    color: var(--color-gray-700);
+  }
   .text-green-700 {
     color: var(--color-green-700);
   }
@@ -529,6 +590,9 @@
   }
   .text-lime-800 {
     color: var(--color-lime-800);
+  }
+  .text-mauve-400 {
+    color: var(--color-mauve-400);
   }
   .text-mauve-500 {
     color: var(--color-mauve-500);
@@ -556,6 +620,9 @@
   }
   .text-red-800 {
     color: var(--color-red-800);
+  }
+  .text-red-900 {
+    color: var(--color-red-900);
   }
   .text-rose-500 {
     color: var(--color-rose-500);
@@ -637,18 +704,6 @@
   @media (width >= 48rem) {
     .md\:grid-cols-3 {
       grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-    .md\:py-1\.5 {
-      padding-block: calc(var(--spacing) * 1.5);
-    }
-    .md\:py-2 {
-      padding-block: calc(var(--spacing) * 2);
-    }
-    .md\:py-2\.5 {
-      padding-block: calc(var(--spacing) * 2.5);
-    }
-    .md\:py-3 {
-      padding-block: calc(var(--spacing) * 3);
     }
   }
 }
