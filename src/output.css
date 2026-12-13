@@ -334,6 +334,12 @@
   .resize {
     resize: both;
   }
+  .\[scrollbar-gutter\:stable\] {
+    scrollbar-gutter: stable;
+  }
+  .scrollbar-gutter-stable {
+    scrollbar-gutter: stable;
+  }
   .columns-3 {
     columns: 3;
   }
@@ -634,6 +640,9 @@
     }
     .md\:py-1\.5 {
       padding-block: calc(var(--spacing) * 1.5);
+    }
+    .md\:py-2 {
+      padding-block: calc(var(--spacing) * 2);
     }
     .md\:py-2\.5 {
       padding-block: calc(var(--spacing) * 2.5);
