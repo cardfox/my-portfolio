@@ -9,9 +9,9 @@
 		<title>Quine</title>
 		
 		
-	</head>
-	<header class="fixed top-0 left-0 z-50 w-full bg-red-900 flex justify-center shadow-m">
-		<nav class="mx-auto flex max-w-7xl items-center px-4 py-2">
+	</head class="min-h-screen flex flex-col">
+	<header class="fixed top-0 left-0 z-50 w-full h-10 bg-red-900 flex justify-center shadow-m">
+		<nav class="mx-auto flex max-w-7xl items-center px-4">
 			<ul class="flex items-center gap-10 text-lg">
 			<li><a href="./" class="py-5 text-lg hover:text-pink-400 hover:underline font-igotup text-rose-500">Home</a></li>
 			<li><a href="./art.html" class="py-5 text-lg hover:text-pink-400 hover:underline font-igotup text-rose-500">Art</a></li>
@@ -21,8 +21,8 @@
 			</ul>
 		</nav>
 	</header>
-<main class="pt-8">
-    <body class="text-center bg-[#d2a7d6] p-10"></body>
+<main class="flex flex-col h-screen pt-14.5">
+    <body class="min-h-screen text-center bg-[#d2a7d6]"></body>
 	<p class="text-sm font-igotup text-mauve-500">This site was built with html and Tailwind.</p>
         <h1 class="text-2xl text-mauve-700 font-zoyam mt-8 mb-8">About me</h1>
         <p class="text-base font-igotup text-mauve-700">I enjoy music. I also make music! Music is great. <br> Musicians I like include: <br>-Patricia Taxxon<br>-Tanger<br>-Ajackal<br></p>
@@ -37,11 +37,15 @@
 			<br>Currently the generative type of AI is pretty hard to avoid, but I try to restrict my use of it.</p>
 		<p class="text-xl font-igotup text-mauve-700 pt-10">Please do not use my data to train ai! I plan to poison this site so it becomes very very difficult to extract stuff from it</p>
 
+<div class="flex-1"></div>
 
-</main>
-	<footer class="flex h-auto left-0 z-10 w-full bg-[#7d507b] py-2 px-5 justify-center">
+<div class="pt-5">
+	<footer class="flex left-0 z-10 w-screen bg-[#7d507b] py-1 px-5 justify-center">
 		<div class="mx-auto text-xs font-mono text-[#e07ea5]">
-			<p>Made with {<}3</p>
+			<p>Made with &lt;3</p>
 		</div>
 	</footer>
+</div>
+
+</main>
 </html>
