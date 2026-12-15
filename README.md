@@ -21,16 +21,16 @@ Things I've added:
 - stuff i like
 - links to old sites
 - [1] piece of art
-- ~~Favicons?~~
+- Favicons!
 - Navigation bar
 - font testing page
 
   
 things to add:
-- examples of art
+- ~~examples of art~~
 - examples of music, gotta figure out how embedding works
 - probably random illustrations for flavour haha getit flavour as in flavour town haha im so creative and original
-- Actual formatting and putting stuff in places
+- ~~Actual formatting and putting stuff in places~~
 - Decoration bits
 - Animation
 - ~~more pages, not sure how to do that~~
@@ -41,11 +41,15 @@ Notes about the progress:
 - Why is adding a font and having it work so difficult?
 - Why is trying to have a link that just works so difficult?
 - Why is adding spacing above and below text so difficult???
+- Why is trying to add a footer that sits at the bottom so difficult?
+- Why is making the scroll bar gap disappear while still keeping the header text positions be consistent so difficult?
 
 
 Notes to myself:
 - so favicons don't work on the file when you test it as a tab, who knew? (not me)
 - I did the tailwind install process like 5 times and it works now but i don't know how it's working so I'm not gonna touch any of the tailwind bits
+
+- 15/12/26: favicon works :D
 
 
 
