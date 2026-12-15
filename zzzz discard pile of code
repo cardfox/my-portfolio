@@ -22,3 +22,5 @@ Failed Favicons
 }
 
 <div class="columns-3 space-y-8 gap-8 mb-10">
+
+   transition duration-300 group-hover:brightness-50 hover:brightness-100!
